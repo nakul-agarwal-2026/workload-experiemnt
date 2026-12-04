@@ -1,0 +1,7 @@
+task,size_label,n,mean_seconds,best_seconds
+sum_of_squares,small,100000,0.0203,0.0189
+sum_of_squares,medium,1000000,0.1961,0.1471
+sum_of_squares,large,10000000,1.8136,1.7653
+sort_random,small,100000,0.028,0.0273
+sort_random,medium,1000000,0.4044,0.4013
+sort_random,large,10000000,5.6434,5.4014
